@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Indigo / Slate Palette -->
+    <color name="primary">#4F46E5</color>
+    <color name="primaryContainer">#E0E7FF</color>
+    <color name="onPrimaryContainer">#312E81</color>
+
+    <color name="secondary">#10B981</color>
+    <color name="secondaryContainer">#D1FAE5</color>
+
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#1E293B</color>
+
+    <color name="black">#0F172A</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="gray">#94A3B8</color> <!-- Pending -->
+    <color name="orange">#F59E0B</color> <!-- Running -->
+    <color name="green">#10B981</color> <!-- Done -->
+    <color name="red">#EF4444</color> <!-- Error -->
+
+    <!-- Code Block Background -->
+    <color name="code_background">#1E293B</color>
+    <color name="code_text">#38BDF8</color>
+</resources>

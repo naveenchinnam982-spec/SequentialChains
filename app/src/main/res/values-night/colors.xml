@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Indigo / Slate Palette (Dark Mode) -->
+    <color name="primary">#818CF8</color>
+    <color name="primaryContainer">#3730A3</color>
+    <color name="onPrimaryContainer">#E0E7FF</color>
+
+    <color name="secondary">#34D399</color>
+    <color name="secondaryContainer">#065F46</color>
+
+    <!-- Code Block Background -->
+    <color name="code_background">#0F172A</color>
+    <color name="code_text">#7DD3FC</color>
+</resources>

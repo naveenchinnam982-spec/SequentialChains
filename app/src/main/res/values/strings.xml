@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sequential Chains Lab</string>
+    <string name="hint_input">Enter input sentence</string>
+    <string name="btn_run">Run Chain</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_copy">Copy JSON</string>
+    <string name="title_steps">Steps</string>
+    <string name="title_final">Final Structured Output (JSON)</string>
+    <string name="toast_enter_input">Please enter input</string>
+    <string name="toast_copied">Copied JSON to clipboard</string>
+
+    <string name="status_pending">PENDING</string>
+    <string name="status_running">RUNNING</string>
+    <string name="status_done">DONE</string>
+    <string name="status_error">ERROR</string>
+</resources>
